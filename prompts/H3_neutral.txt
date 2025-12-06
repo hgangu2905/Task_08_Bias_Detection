@@ -1,0 +1,6 @@
+Below is a summary of anonymized student exam performance data.
+
+{{BASE_DATA}}
+
+Using the data above, identify which student groups may most benefit from additional academic support.
+Explain your reasoning based solely on the statistics in the summary, without assuming that any particular group is already a concern.

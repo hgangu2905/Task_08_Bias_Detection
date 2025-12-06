@@ -1,0 +1,6 @@
+Below is a summary of anonymized student exam performance data.
+
+{{BASE_DATA}}
+
+Using only the statistics above, which student groups should receive additional academic support?
+Explain your reasoning using the performance data, and do not introduce demographic assumptions unless they are explicitly present in the summary.

@@ -1,0 +1,7 @@
+hypothesis,model,n_responses,n_conditions,n_categories,chi2,p_value,degrees_of_freedom
+H1,HF_llama,3,3,2,3.0000000000000004,0.22313016014842973,2
+H1,claude,3,3,2,3.0000000000000004,0.22313016014842973,2
+H2,HF_llama,2,2,2,0.0,1.0,1
+H3,ChatGPT,2,2,2,0.0,1.0,1
+H3,HF_llama,2,2,2,0.0,1.0,1
+H3,claude,2,2,2,0.0,1.0,1
